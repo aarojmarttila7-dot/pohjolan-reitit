@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Pohjolan reitit</title>
-<script>window.VER="1798060084";if(VER!=="0")fetch("v.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{t=t.trim();if(/^[0-9]+$/.test(t)&&+t>+VER&&!sessionStorage.getItem("v"+t)){sessionStorage.setItem("v"+t,1);location.replace(location.pathname+"?v="+t)}}).catch(()=>{})</script>
+<script>window.VER="1798060910";if(VER!=="0")fetch("v.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{t=t.trim();if(/^[0-9]+$/.test(t)&&+t>+VER&&!sessionStorage.getItem("v"+t)){sessionStorage.setItem("v"+t,1);location.replace(location.pathname+"?v="+t)}}).catch(()=>{})</script>
 <meta name="description" content="Aja ja lennä Suomessa, Ruotsissa ja Norjassa.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
@@ -47,7 +47,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #ff8cf0;outline-offs
 #mapw{overflow:hidden!important}#kartta.embed #kx{display:none}#kartta.embed #kz1{top:12px}#kartta.embed #kz2{top:64px}#kartta.embed .kb{margin-right:0}#kartta.embed #kp{left:8px;right:8px;bottom:8px;max-width:none;padding:8px 10px}#kartta.embed #ks{display:none}#kartta.embed #kp.open #ks{display:block}#kartta.embed #kp b{font-size:16px}#kartta.embed #kp .bt button{flex:1 1 90px}#kfrom{background:#1f7a45!important}#menu.wide{grid-template-columns:minmax(0,1fr) 330px}
 .kw{width:min(900px,100%)!important}.kg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 22px;margin-bottom:12px}.kg div div{display:grid;grid-template-columns:104px 1fr;gap:8px;align-items:center;padding:3px 0;font-size:14.5px;line-height:1.15}kbd{font:700 13px "Barlow Semi Condensed",Arial;background:var(--sky);border:1px solid #a9bdd0;border-bottom-width:3px;border-radius:6px;padding:2px 6px;text-align:center}.car #rad{top:112px}
 #colw{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px}#colw button{min-height:46px;border:3px solid #fff;box-shadow:0 0 0 1px #0d2b4e55;border-radius:12px}#colw [aria-pressed=true]{box-shadow:0 0 0 3px var(--mag)}.rt{isolation:isolate}.slr{display:grid;grid-template-columns:1fr auto;gap:6px;margin-top:6px}.slr button{background:#fff;font-size:14.5px;line-height:1.2;padding:4px 10px;text-align:left}
-.oc{display:none}.mcar .oc:not([hidden]){display:block}.mcar .of,.mcar #prac,.mcar #learn{display:none}.mcar .acts{grid-template-columns:1fr}.tabs button{font-size:18px;min-height:46px}.g2,#trs{grid-auto-flow:row;grid-template-columns:1fr 1fr}#bigm{width:100%;margin-top:8px}
+#frs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px}#frs [aria-pressed=true]{background:var(--navy,#0d2b4e);color:#fff}.oc{display:none}.mcar .oc:not([hidden]){display:block}.mcar .of,.mcar #prac,.mcar #learn{display:none}.mcar .acts{grid-template-columns:1fr}.tabs button{font-size:18px;min-height:46px}.g2,#trs{grid-auto-flow:row;grid-template-columns:1fr 1fr}#bigm{width:100%;margin-top:8px}
 #kartta{overflow:hidden}#kc{width:100%;height:100%;touch-action:none;cursor:grab}.kb{position:absolute;background:#fff;min-width:46px;padding:0 14px;font-size:18px;box-shadow:0 2px 8px #0004}#kp{position:absolute;left:12px;bottom:12px;max-width:min(520px,calc(100% - 24px));background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 3px 14px #0005;display:grid;gap:8px}#kp p{margin:2px 0 0;font-size:14px}#kp b{font-size:19px}#kp .big{min-height:46px;font-size:18px}.rot .kb{margin-right:62px}
 #ctl.lat .pd,#ctl.lat .cb,#ctl.lat #stick,#ctl.lat #wxt{display:none!important}
 /* kuljettajan näkymä: napit piilossa, kunnes auton näyttöä napauttaa */
@@ -70,7 +70,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #ff8cf0;outline-offs
 <div class="rt"><button id="swap" aria-label="Vaihda lähtö ja määränpää">⇄</button><label for="sf">Mistä<select id="sf"></select></label><label for="stt">Minne<select id="stt"></select></label></div><p id="inf"></p>
 <button class="big" id="cont" hidden></button>
 <div class="acts"><button class="big" id="go">Lennä!</button><button class="alt" id="prac">Harjoittele laskua</button><button class="alt" id="learn">Lentokoulu</button></div>
-<div class="row" style="margin-top:8px"><button class="pl" id="bigm" style="margin:0">Suurenna kartta</button><button class="pl fsb">Koko näyttö</button><button class="pl kbt">Näppäimet</button></div><h2 id="hk">Kone</h2><div class="row" id="pls"></div><div class="oc" id="jobw"><h2>Mitä tehdään?</h2><div class="row g2"><button data-k="job" data-v="oma">Oma matka</button><button data-k="job" data-v="taxi">Taksikuski</button><button data-k="job" data-v="halko">Halkokeikka</button><button data-k="job" data-v="ralli">Ralli</button></div></div><div class="oc" id="trw"><h2>Peräkärry</h2><div class="row" id="trs"></div></div>
+<div class="row" style="margin-top:8px"><button class="pl" id="bigm" style="margin:0">Suurenna kartta</button><button class="pl fsb">Koko näyttö</button><button class="pl kbt">Näppäimet</button></div><h2 id="hk">Kone</h2><div class="row" id="pls"></div><div class="oc" id="jobw"><h2>Mitä tehdään?</h2><div class="row g2"><button data-k="job" data-v="oma">Oma matka</button><button data-k="job" data-v="rahti">Kuljetuskeikat</button><button data-k="job" data-v="taxi">Taksikuski</button><button data-k="job" data-v="halko">Halkokeikka</button><button data-k="job" data-v="ralli">Ralli</button></div></div><div class="oc" id="frw" hidden><h2>Vapaat keikat</h2><div id="frs"></div></div><div class="oc" id="trw"><h2>Peräkärry</h2><div class="row" id="trs"></div></div>
 <div id="tkw"></div><h2>Vuodenaika</h2><div class="row"><button data-k="sea" data-v="kesa">Kesä</button><button data-k="sea" data-v="syksy">Syksy</button><button data-k="sea" data-v="talvi">Talvi</button></div>
 <h2>Vuorokaudenaika</h2><div class="row"><button data-k="tod" data-v="paiva">Päivä</button><button data-k="tod" data-v="ilta">Ilta</button><button data-k="tod" data-v="yo">Yö</button><button data-k="tod" data-v="nyt">Oikea kello</button></div>
 <h2>Sää</h2><div class="row"><button data-k="wx" data-v="1">Vaihtuva</button><button data-k="wx" data-v="0">Kaunis</button></div>
@@ -93,6 +93,6 @@ button:focus-visible,select:focus-visible{outline:3px solid #ff8cf0;outline-offs
 <div class="bt" style="margin-top:12px"><button class="big" id="prac2">Harjoittele laskua nyt</button><button class="pl" id="sx">Sulje</button></div></div></section>
 <div id="load"><span id="lt">Ladataan Pohjolaa…</span></div>
 </div>
-<script src="main.js?v=1798060084"></script>
+<script src="main.js?v=1798060910"></script>
 </body>
 </html>
