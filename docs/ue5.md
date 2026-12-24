@@ -1,0 +1,47 @@
+# UE5-peli: siirretty tilanne
+
+Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesivulta (24.12. klo 22.06). Pelin tiedostoja ei ole nähty tästä istunnosta, koska ne ovat vain omistajan Macilla. Ajantasainen totuus on siellä: `JATKO.md`, `PROJECT_NOTES.md`, `TEHTAVAT.md`.
+
+## Mikä peli on
+Talvinen Rovaniemi, sähköauto, oma koti ja keikat. Tavoitteena aito tunnelma ja tasainen 60 fps. Vain ilmaista sisältöä, ei oikeita logoja.
+
+## Työnjako
+- Paikallinen tekoäly ("Pelin tekijä") tekee pieniä lisäosia listalta.
+- Claude neuvoo sitä ja tekee isot työt.
+- `Bridge/LUKKO.txt` estää kahta tekijää muokkaamasta yhtä aikaa.
+
+## Tila 24.12. klo 22.06
+Lista 168 tehtävää: 47 tehty, 4 ei onnistunut (vanha versio palautettu), 117 tekemättä. Seuraavana Moottoritauko.
+Ei onnistunut: Latauksen loppusumma, Sekuntikello, Säästötavoite, Vitsi radiosta.
+
+Klo 21.43 korjattiin tarkistaja, joka hylkäsi oikein tehtyjä lisäosia, koska se ymmärsi sanan "kerran" väärin. 10 lisäosaa palautettiin listalle.
+
+## Isojen töiden järjestys
+0. 60 fps
+1. Kävely: tahmeus, käsien heilunta, vino takki
+2. Kodin sisusta
+3. Kaupat kartalle
+4. Moottorikelkka
+5. Aito lataus
+6. Omakotitalot
+7. Äänet
+8. Ajotuntuma
+9. Auto
+
+Kohtia 0 ja 1 ei ollut vielä tehty 24.12. klo 21.42.
+
+## Oikeaksi ohjelmaksi
+Päätetty 24.12. klo 22.08: tehdään vaiheittain lähiviikkoina. Suunnitelma on Macilla tiedostossa `OHJELMAKSI.md`.
+- Nyt logiikka on Pythonia, joka toimii vain Unrealin editorissa. Se siirretään C++:aan (ydin noin 1 200 riviä, lisäosat noin 440).
+- Ensin 60 fps ja kävely, sitten pakkauskoe, sitten auto, sää ja raha, koti ja kävely, kartta ja liikenne, lisäosat.
+- Pakkauskoe alkaa, kun omistaja kirjoittaa "kokeile ohjelmaksi".
+
+## Avoimet kysymykset
+- Hyödyttääkö Unrealin oma MCP-liitännäinen tai muu avoin lähdekoodi? Omistajan viimeinen kysymys avoimesta lähdekoodista (klo 22.52) jäi vastaamatta.
+- Rovaniemen karttapaketti UE5:tä varten (611 km teitä, 12 422 rakennusta, noin 480 000 puuta) oli tekeillä 24.12. klo 00.45, kun istunto katkesi. Ei tiedossa, päätyikö se Macille.
+- Varmuuskopio Macin ulkopuolelle puuttui, sikäli kuin tiedetään.
+
+## Rajat
+- Ei ostoksia, lisenssien hyväksymistä, tilejä eikä asetusmuutoksia.
+- Ei poistoja: tiedostot siirretään. Varmuuskopio ennen muutosta.
+- Ohjelmia ei käynnistetä eikä suljeta Unrealin sillan kautta.
