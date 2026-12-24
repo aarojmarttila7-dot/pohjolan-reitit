@@ -26,3 +26,11 @@ Repossa on vain koottu peli. Muokattava lähdekoodi (`src/`, `p_g.py`, `all.sh`,
 
 ## Karttojen lisenssit
 Open Charge Map / NOBIL, Maanmittauslaitos 2025 (CC BY 4.0), Digiroad 2025, GSHHG / WDBII (LGPL), Natural Earth. Maininnat pidetään pelin karttaruudussa.
+
+## Haarassa odottaa, ei julkaistu (25.12.2026)
+Tehty suoraan koottuihin tiedostoihin, joten muutokset pitää siirtää myös lähdekoodiin, jos se löytyy.
+- Toiminta ilman nettiä (`sw.js`). Testattu: valikko ja matkan aloitus toimivat palvelin sammutettuna, ja uusi versio korvaa vanhan. Kartan tarkat palat tallentuvat vasta, kun ne on kerran ladattu.
+- Fontti omana tiedostona (`fontit/`), ei hakuja Googlelta.
+- Keksityt nimet huoltoasemille ja osalle latausasemista.
+- Tietosuojasivu ja Androidin kuvake.
+- Avoin: testikoneella taivas näkyi mustana päivällä. Ei selvitetty, onko vika myös julkaistussa versiossa tai oikeilla laitteilla. Tarkista ennen julkaisua.
