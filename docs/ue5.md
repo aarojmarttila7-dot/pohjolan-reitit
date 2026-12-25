@@ -39,6 +39,14 @@ Kohtia 0 ja 1 ei ollut vielä tehty 24.12. klo 21.42.
 Omistaja pelasi oikeaa peliä noin kaksi minuuttia, ja pelin oma mittaus vahvisti tuloksen: keskiarvo 64, alin 57, autolla ajaessa 61. Olosuhteet: ilta, lumimyrsky, kuvan tarkkuus lähes koko ajan 100 %. Pitkää ajoa, päivää ja kaikkia alueita ei ole vielä mitattu.
 Kävelyn korjaus (kohta 1) alkoi Macin omassa Claude-istunnossa klo 9.21.
 
+## Tila 25.12. klo 12
+- Kävely korjattu Macilla klo 9.38, koeajo läpi. Omistaja kokeili ja sanoi pelin olevan sama, joten Macin istunto tarkisti uuden kävelyn oikeassa pelissä (tulos Macin `JATKO.md`:ssä).
+- Omistajan uudet pyynnöt järjestyksessä: aloitusruutu ja Esc-valikko (jatka, tallenna, äänenvoimakkuus, lopeta), kesä (talvi jää talteen), uusi auto.
+- Uusi auto on mallinnettu: Enyaq-tyylinen sähkökatumaasturi, sisusta ja mittaristo, samat akselit ja renkaan säde kuin nykyisessä. Malli ja vientiohje ovat Macilla pelin kansiossa `Bridge/tuonti/Uusi_auto/`. Ei vielä pelissä. Omistaja pyysi oikean merkin omaan peliinsä; se on irrallinen osa ja vaihdetaan, jos peli julkaistaan.
+- Omistaja on viikonlopun poissa ja pyysi tekemään peliä itsenäisesti. Macin istunto tekee listan peräkkäin.
+- Omistaja haluaa patch notesit prosentteineen. Niitä varten on yksityinen seurantasivu "Pelin muutokset".
+- Pilvi-istunto ei herää ajastuksella. Ajastettu iso työ kaatui klo 11.35 käyttörajaan; raja nollautui klo 12.
+
 ## Liikepaketti kävelyyn
 25.12. koottiin omistajalle `Pohjolan_liikkeet.zip`: 35 liikettä (kävely, hölkkä, kantaminen, istuminen, ajoasento), lähde Quaternius Universal Animation Library 1 ja 2, CC0. Ohje on paketin tiedostossa `LUE_MINUT.md`. Ei vielä tuotu Unrealiin eikä testattu siellä.
 
