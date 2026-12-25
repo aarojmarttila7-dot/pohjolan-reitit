@@ -35,8 +35,9 @@ Mac ei ollut tavoitettavissa 25.12. klo 7-9, joten aamun ajot jäivät odottamaa
 
 Kohtia 0 ja 1 ei ollut vielä tehty 24.12. klo 21.42.
 
-## 60 fps
-25.12. aamulla omistaja kokeili peliä ja kertoi sen pyörivän 60 fps. Omistajan mukaan näin oli kotona, sumusäässä ja muuallakin. Keskustaa, yötä ja lumimyrskyä omistaja ei maininnut erikseen. Seuraavaksi kohta 1, kävely.
+## 60 fps: saavutettu 25.12. klo 9.20
+Omistaja pelasi oikeaa peliä noin kaksi minuuttia, ja pelin oma mittaus vahvisti tuloksen: keskiarvo 64, alin 57, autolla ajaessa 61. Olosuhteet: ilta, lumimyrsky, kuvan tarkkuus lähes koko ajan 100 %. Pitkää ajoa, päivää ja kaikkia alueita ei ole vielä mitattu.
+Kävelyn korjaus (kohta 1) alkoi Macin omassa Claude-istunnossa klo 9.21.
 
 ## Liikepaketti kävelyyn
 25.12. koottiin omistajalle `Pohjolan_liikkeet.zip`: 35 liikettä (kävely, hölkkä, kantaminen, istuminen, ajoasento), lähde Quaternius Universal Animation Library 1 ja 2, CC0. Ohje on paketin tiedostossa `LUE_MINUT.md`. Ei vielä tuotu Unrealiin eikä testattu siellä.
