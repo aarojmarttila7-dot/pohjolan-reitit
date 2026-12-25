@@ -16,6 +16,11 @@ Ei onnistunut: Latauksen loppusumma, Sekuntikello, Säästötavoite, Vitsi radio
 
 Klo 21.43 korjattiin tarkistaja, joka hylkäsi oikein tehtyjä lisäosia, koska se ymmärsi sanan "kerran" väärin. 10 lisäosaa palautettiin listalle.
 
+## Tila 25.12. klo 00.45
+Listasta käyty läpi 140/208 (listalle tuli yöllä lisää ideoita). Koeajo meni läpi 98 lisäosalla.
+60 fps, osa 1 tehty: noin tuhannella kerrostalolla on kevyet kaukoversiot. Mallien piirto keveni 10,5 -> 7,9 ms, koko kuva vain 33,1 -> 31,7 ms (editorissa, luku heittelee). Oikean pelin nopeutta ei ole mitattu. Seuraavaksi liikenneautot ja maasto.
+Mac ei ollut tavoitettavissa 25.12. klo 7-9, joten aamun ajot jäivät odottamaan.
+
 ## Isojen töiden järjestys
 0. 60 fps
 1. Kävely: tahmeus, käsien heilunta, vino takki
