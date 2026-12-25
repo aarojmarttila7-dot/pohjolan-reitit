@@ -35,6 +35,9 @@ Mac ei ollut tavoitettavissa 25.12. klo 7-9, joten aamun ajot jäivät odottamaa
 
 Kohtia 0 ja 1 ei ollut vielä tehty 24.12. klo 21.42.
 
+## Liikepaketti kävelyyn
+25.12. koottiin omistajalle `Pohjolan_liikkeet.zip`: 35 liikettä (kävely, hölkkä, kantaminen, istuminen, ajoasento), lähde Quaternius Universal Animation Library 1 ja 2, CC0. Ohje on paketin tiedostossa `LUE_MINUT.md`. Ei vielä tuotu Unrealiin eikä testattu siellä.
+
 ## Oikeaksi ohjelmaksi
 Päätetty 24.12. klo 22.08: tehdään vaiheittain lähiviikkoina. Suunnitelma on Macilla tiedostossa `OHJELMAKSI.md`.
 - Nyt logiikka on Pythonia, joka toimii vain Unrealin editorissa. Se siirretään C++:aan (ydin noin 1 200 riviä, lisäosat noin 440).
