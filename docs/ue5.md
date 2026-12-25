@@ -43,7 +43,8 @@ Kävelyn korjaus (kohta 1) alkoi Macin omassa Claude-istunnossa klo 9.21.
 - Kävely korjattu Macilla klo 9.38, koeajo läpi. Omistaja kokeili ja sanoi pelin olevan sama, joten Macin istunto tarkisti uuden kävelyn oikeassa pelissä (tulos Macin `JATKO.md`:ssä).
 - Omistajan uudet pyynnöt järjestyksessä: aloitusruutu ja Esc-valikko (jatka, tallenna, äänenvoimakkuus, lopeta), kesä (talvi jää talteen), uusi auto.
 - Uusi auto on mallinnettu: Enyaq-tyylinen sähkökatumaasturi, sisusta ja mittaristo, samat akselit ja renkaan säde kuin nykyisessä. Malli ja vientiohje ovat Macilla pelin kansiossa `Bridge/tuonti/Uusi_auto/`. Ei vielä pelissä. Omistaja pyysi oikean merkin omaan peliinsä; se on irrallinen osa ja vaihdetaan, jos peli julkaistaan.
-- Omistaja on viikonlopun poissa ja pyysi tekemään peliä itsenäisesti. Macin istunto tekee listan peräkkäin.
+- Sen jälkeen: nykimisen korjaus (peli putosi hetkittäin 20-43 kuvaan sekunnissa) ja MetaHuman-hahmo. Kirjautumiset, lisenssit ja asennukset jäävät omistajalle.
+- Omistaja on poissa 29.12. asti ja pyysi tekemään peliä itsenäisesti. Macin istunto tekee listan peräkkäin.
 - Omistaja haluaa patch notesit prosentteineen. Niitä varten on yksityinen seurantasivu "Pelin muutokset".
 - Pilvi-istunto ei herää ajastuksella. Ajastettu iso työ kaatui klo 11.35 käyttörajaan; raja nollautui klo 12.
 
