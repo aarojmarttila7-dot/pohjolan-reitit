@@ -1,0 +1,68 @@
+# UE5-peli: siirretty tilanne
+
+Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesivulta (24.12. klo 22.06). Pelin tiedostoja ei ole nähty tästä istunnosta, koska ne ovat vain omistajan Macilla. Ajantasainen totuus on siellä: `JATKO.md`, `PROJECT_NOTES.md`, `TEHTAVAT.md`.
+
+## Mikä peli on
+Talvinen Rovaniemi, sähköauto, oma koti ja keikat. Tavoitteena aito tunnelma ja tasainen 60 fps. Vain ilmaista sisältöä, ei oikeita logoja.
+
+## Työnjako
+- Paikallinen tekoäly ("Pelin tekijä") tekee pieniä lisäosia listalta.
+- Claude neuvoo sitä ja tekee isot työt.
+- `Bridge/LUKKO.txt` estää kahta tekijää muokkaamasta yhtä aikaa.
+
+## Tila 24.12. klo 22.06
+Lista 168 tehtävää: 47 tehty, 4 ei onnistunut (vanha versio palautettu), 117 tekemättä. Seuraavana Moottoritauko.
+Ei onnistunut: Latauksen loppusumma, Sekuntikello, Säästötavoite, Vitsi radiosta.
+
+Klo 21.43 korjattiin tarkistaja, joka hylkäsi oikein tehtyjä lisäosia, koska se ymmärsi sanan "kerran" väärin. 10 lisäosaa palautettiin listalle.
+
+## Tila 25.12. klo 00.45
+Listasta käyty läpi 140/208 (listalle tuli yöllä lisää ideoita). Koeajo meni läpi 98 lisäosalla.
+60 fps, osa 1 tehty: noin tuhannella kerrostalolla on kevyet kaukoversiot. Mallien piirto keveni 10,5 -> 7,9 ms, koko kuva vain 33,1 -> 31,7 ms (editorissa, luku heittelee). Oikean pelin nopeutta ei ole mitattu. Seuraavaksi liikenneautot ja maasto.
+Mac ei ollut tavoitettavissa 25.12. klo 7-9, joten aamun ajot jäivät odottamaan.
+
+## Isojen töiden järjestys
+0. 60 fps
+1. Kävely: tahmeus, käsien heilunta, vino takki
+2. Kodin sisusta
+3. Kaupat kartalle
+4. Moottorikelkka
+5. Aito lataus
+6. Omakotitalot
+7. Äänet
+8. Ajotuntuma
+9. Auto
+
+Kohtia 0 ja 1 ei ollut vielä tehty 24.12. klo 21.42.
+
+## 60 fps: saavutettu 25.12. klo 9.20
+Omistaja pelasi oikeaa peliä noin kaksi minuuttia, ja pelin oma mittaus vahvisti tuloksen: keskiarvo 64, alin 57, autolla ajaessa 61. Olosuhteet: ilta, lumimyrsky, kuvan tarkkuus lähes koko ajan 100 %. Pitkää ajoa, päivää ja kaikkia alueita ei ole vielä mitattu.
+Kävelyn korjaus (kohta 1) alkoi Macin omassa Claude-istunnossa klo 9.21.
+
+## Tila 25.12. klo 12
+- Kävely korjattu Macilla klo 9.38, koeajo läpi. Omistaja kokeili ja sanoi pelin olevan sama, joten Macin istunto tarkisti uuden kävelyn oikeassa pelissä (tulos Macin `JATKO.md`:ssä).
+- Omistajan uudet pyynnöt järjestyksessä: aloitusruutu ja Esc-valikko (jatka, tallenna, äänenvoimakkuus, lopeta), kesä (talvi jää talteen), uusi auto.
+- Uusi auto on mallinnettu: Enyaq-tyylinen sähkökatumaasturi, sisusta ja mittaristo, samat akselit ja renkaan säde kuin nykyisessä. Malli ja vientiohje ovat Macilla pelin kansiossa `Bridge/tuonti/Uusi_auto/`. Ei vielä pelissä. Omistaja pyysi oikean merkin omaan peliinsä; se on irrallinen osa ja vaihdetaan, jos peli julkaistaan.
+- Sen jälkeen: nykimisen korjaus (peli putosi hetkittäin 20-43 kuvaan sekunnissa) ja MetaHuman-hahmo. Kirjautumiset, lisenssit ja asennukset jäävät omistajalle.
+- Omistaja on poissa 29.12. asti ja pyysi tekemään peliä itsenäisesti. Macin istunto tekee listan peräkkäin.
+- Omistaja haluaa patch notesit prosentteineen. Niitä varten on yksityinen seurantasivu "Pelin muutokset".
+- Pilvi-istunto ei herää ajastuksella. Ajastettu iso työ kaatui klo 11.35 käyttörajaan; raja nollautui klo 12.
+
+## Liikepaketti kävelyyn
+25.12. koottiin omistajalle `Pohjolan_liikkeet.zip`: 35 liikettä (kävely, hölkkä, kantaminen, istuminen, ajoasento), lähde Quaternius Universal Animation Library 1 ja 2, CC0. Ohje on paketin tiedostossa `LUE_MINUT.md`. Ei vielä tuotu Unrealiin eikä testattu siellä.
+
+## Oikeaksi ohjelmaksi
+Päätetty 24.12. klo 22.08: tehdään vaiheittain lähiviikkoina. Suunnitelma on Macilla tiedostossa `OHJELMAKSI.md`.
+- Nyt logiikka on Pythonia, joka toimii vain Unrealin editorissa. Se siirretään C++:aan (ydin noin 1 200 riviä, lisäosat noin 440).
+- Ensin 60 fps ja kävely, sitten pakkauskoe, sitten auto, sää ja raha, koti ja kävely, kartta ja liikenne, lisäosat.
+- Pakkauskoe alkaa, kun omistaja kirjoittaa "kokeile ohjelmaksi".
+
+## Avoimet kysymykset
+- Hyödyttääkö Unrealin oma MCP-liitännäinen tai muu avoin lähdekoodi? Omistajan viimeinen kysymys avoimesta lähdekoodista (klo 22.52) jäi vastaamatta.
+- Rovaniemen karttapaketti UE5:tä varten (611 km teitä, 12 422 rakennusta, noin 480 000 puuta) oli tekeillä 24.12. klo 00.45, kun istunto katkesi. Ei tiedossa, päätyikö se Macille.
+- Varmuuskopio Macin ulkopuolelle puuttui, sikäli kuin tiedetään.
+
+## Rajat
+- Ei ostoksia, lisenssien hyväksymistä, tilejä eikä asetusmuutoksia.
+- Ei poistoja: tiedostot siirretään. Varmuuskopio ennen muutosta.
+- Ohjelmia ei käynnistetä eikä suljeta Unrealin sillan kautta.
