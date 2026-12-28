@@ -2,8 +2,19 @@
 
 Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesivulta (24.12. klo 22.06). Pelin tiedostoja ei ole nähty tästä istunnosta, koska ne ovat vain omistajan Macilla. Ajantasainen totuus on siellä: `JATKO.md`, `PROJECT_NOTES.md`, `TEHTAVAT.md`.
 
+## Tila 28.12. klo 19.20 (uusin, ohittaa alla olevat vanhemmat kohdat)
+- Pelissä: aloitusruutu ja Esc-valikko, kesä ja talvi, uusi koti, kelkka, uusi auto sisustoineen, driftaus ja aito ajotuntuma, latausruutu.
+- Uusi keskusta oikean kartan mukaan (Esc, Uusi keskusta): navi, keikat, liikenne, valot, latausasemat, uudet tiet ja lumi. Vanha kaupunki on tallessa. Omistaja päättää, korvaako uusi sen.
+- Grafiikkapäivitys 1.0, noin 30 %: uusi taivas, valo, värit ja valikon Kuvanlaatu (Sujuva 60, Kaunis 30 kuvaa sekunnissa). Puuttuu järven heijastus, metsät, märkä tie ja auton pinnat.
+- Kesämökkialue 1.0, noin 35 %: mallit ja pinnat valmiit omistajan yksityisessä työkansiossa. Ei vielä pelissä.
+- Omistajan ohje 28.12.: tee kesken olevat loppuun, älä aloita uusia. Kesken ovat mökkialueen vienti peliin ja grafiikan loput.
+- Odottaa: soutaminen, sähkölasku, naapurit, Revontulikettu, MetaHuman (omistaja lataa itse), Ounasvaara ja Napapiiri.
+- Tunnetut puutteet: lumivalleista ajaa läpi, pilvet eivät tee varjoja, pitkää ajoa ja näkyvää ikkunaa ei ole testattu, uudessa keskustassa ei ole jalankulkijoita.
+- Oikeat merkit ovat vain omistajan omaan käyttöön, irrallisina osina. Ne vaihdetaan, jos peli julkaistaan.
+- Viikkoraja ei saa täyttyä viikon aikana: uutta osaa ei aloiteta, kun käyttö on 85 % tai yli.
+
 ## Mikä peli on
-Talvinen Rovaniemi, sähköauto, oma koti ja keikat. Tavoitteena aito tunnelma ja tasainen 60 fps. Vain ilmaista sisältöä, ei oikeita logoja.
+Talvinen Rovaniemi, sähköauto, oma koti ja keikat. Tavoitteena aito tunnelma ja tasainen 60 fps. Vain ilmaista sisältöä.
 
 ## Työnjako
 - Paikallinen tekoäly ("Pelin tekijä") tekee pieniä lisäosia listalta.
