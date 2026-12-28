@@ -7,7 +7,7 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Uusi keskusta oikean kartan mukaan (Esc, Uusi keskusta): navi, keikat, liikenne, valot, latausasemat, uudet tiet ja lumi. Vanha kaupunki on tallessa. Omistaja päättää, korvaako uusi sen.
 - Grafiikkapäivitys 1.0, noin 30 %: uusi taivas, valo, värit ja valikon Kuvanlaatu (Sujuva 60, Kaunis 30 kuvaa sekunnissa). Puuttuu järven heijastus, metsät, märkä tie ja auton pinnat.
 - Kesämökkialue 1.0, noin 35 %: mallit ja pinnat valmiit omistajan yksityisessä työkansiossa. Ei vielä pelissä.
-- Omistajan ohje 28.12.: tee kesken olevat loppuun, älä aloita uusia. Kesken ovat mökkialueen vienti peliin ja grafiikan loput.
+- Omistajan ohje 28.12.: tee kesken olevat loppuun, älä aloita uusia. Macin aloittamat osat ovat valmiit ja testatut, ja pelin teko on siellä tauolla omistajan pyynnöstä. Mökkialueen vienti peliin ja grafiikan loput alkavat vasta, kun omistaja kirjoittaa Macin istunnolle itse.
 - Odottaa: soutaminen, sähkölasku, naapurit, Revontulikettu, MetaHuman (omistaja lataa itse), Ounasvaara ja Napapiiri.
 - Tunnetut puutteet: lumivalleista ajaa läpi, pilvet eivät tee varjoja, pitkää ajoa ja näkyvää ikkunaa ei ole testattu, uudessa keskustassa ei ole jalankulkijoita.
 - Oikeat merkit ovat vain omistajan omaan käyttöön, irrallisina osina. Ne vaihdetaan, jos peli julkaistaan.
