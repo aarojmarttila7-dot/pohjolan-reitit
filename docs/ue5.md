@@ -11,6 +11,15 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 30.12. klo 15.15
+- Pelissä klo 13.17–13.32 alkaen: Audin moottoriääni 2, vaihteet nuolinäppäimillä (7 = automaatti, ajo W:llä ja S:llä) ja lyhyen nykäyksen korjaus.
+- Pelissä klo 13.45 alkaen: puulla lämpenevä sauna, klapit ja ostoskassi. Saunan sisätila puuttuu vielä.
+- Pelissä klo 14.09 alkaen: viimeistelty Audi, pyyhkijät ja sadepisarat. Klo 15.04 alkaen: vanha kyläkauppa.
+- Macilla kokeissa: tienvarren esineet ja rekan 17 työtä (16 tarjolla heti, kentän kastelu odottaa kenttää). Rekan äänet (55 + 43) kytketään testiversioon. V8:n moottoriääni viedään peliin vasta, kun omistaja on kuunnellut sen.
+- Pilvessä kesken: kootun rekan tarkistus, rekan töiden esineiden tarkistus ja metsästä kevyempi versio.
+- Uusi metsä ei mennyt peliin: metsäpolku 18,9 ms, vanhalla metsällä 17,3 ms (raja 16,7 ms).
+- Opittua: Nanite maksaa Macilla aina noin 2–3 ms, joten pienet rakennukset tehdään ilman sitä.
+
 ### Lisäys 30.12. klo 13.05
 - Pelissä klo 12.33 alkaen: rallituntuma (0–100 noin 3 s, perä lähtee kaasulla, paremmin kääntyvä kovassa vauhdissa).
 - Pelissä sen jälkeen: oikeista äänitteistä tehdyt äänet ja siistimpi maisema, sekä klo 13.02 renkaiden savu, sorapöly ja pieniä korjauksia (uinti ja kauppa jatkuvat samasta paikasta).
