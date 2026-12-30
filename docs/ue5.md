@@ -13,6 +13,8 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 
 ### Lisäys 31.12. klo 0.32: TAUOLLA omistajan pyynnöstä
 - Omistaja: "Laita nyt pauselle. Sanon ku jatkat". Mitään ei aloiteta eikä viedä peliin ennen kuin omistaja sanoo. Myös Mac sai taukopyynnön.
+- Pelissä klo 0.19 alkaen: uusi kevyt metsä. Rekan ajossa 60,0 kuvaa Sujuva-tilassa, Kaunis mittaamatta. Avoinna: kylässä satunnaisia nykäyksiä (52–60 kuvaa) sekä vanhalla että uudella metsällä.
+- Mac pysähtyi klo 0.32, peli on ehjä ja kiinni. Kulutus ja hinnat ovat vain testiversiossa: 24,2 l/100 km tyhjänä ja 27,9 täytenä tasaisella 80 km/h. Korjattava ennen vientiä: samasta kaivosta saa liikaa rahaa, jos työn siirtää tai peruu kesken imun. Ajon tarkistus jäi kesken.
 - Pilven työt pysäytettiin kesken. Tehty mutta ei vielä tarkistettu loppuun: pihat ja talot, asemat, nurmikkotyö, tien pinta, järvivesi, valo, kasvit ja bussin ajo. Kesken: leikkurin malli, tien reuna, uusien työpaikkojen kytkentä, autojen ja talojen pinnat, aloitussivun kolme ehdotusta sekä bussin ulkokuori, sisätila, matkustajat, tehtävät ja äänet.
 - Keskeneräisten töiden koodit, mallit, äänet ja tekijöiden tulokset ovat yksityisessä artifactissa "Pohjolan reitit: työkansio 3".
 
