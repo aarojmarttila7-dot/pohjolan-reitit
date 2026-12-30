@@ -11,6 +11,12 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 30.12. klo 22.55
+- Pelissä klo 22.50 alkaen: vedessä ei voi enää ajaa. Moottori sammuu (ralliauto noin 0,5 m, rekka noin 1 m), T hinaa tielle 60 eurolla, ja koko järvessä voi uida.
+- Omistaja antoi Macille klo 22.45 luvan hakea ja viedä yöllä kokeen jälkeen: tiet, vesi, pihat ja talot, tankkaus ja tyhjennyspaikat, leikkuri, uudet työt, kulutus ja hinnat, grafiikka ja uusi aloitussivu. Varmuuskopio ennen jokaista.
+- Uusi toive klo 22.51: linja-auto (valkoinen Volvo 9700), viimeistelty sisältä ja ulkoa, ja tehtävä, jossa haetaan ihmisiä eri paikoista ja viedään kotiin. Tekeillä pilvessä. Viedään peliin vasta, kun omistaja vahvistaa sen Macin keskustelussa.
+- 12 vertailukuvaa nykyisestä pelistä ja mittaukset ovat artifactissa "Pohjolan reitit: pelin tiedot". Suurimmat puutteet: tumma ja violetti päivätaivas, tyhjä kaukomaisema ja puiden mallit. Varaa on soratiellä ja ohjaamossa noin 1 ms, muualla 2–5 ms.
+
 ### Lisäys 30.12. klo 22.45
 - Pelissä klo 22.40 alkaen: peilit ruudulle peruuttaessa, näkökulman säätö (+, –, rulla ja Esc-valikko), moottorin kuumeneminen ja hajoaminen, nurmella sama kiihtyvyys kuin tiellä, siistimpi ruutu ja kulutus rekan kojelaudassa. Mitattu 60 kuvaa sekunnissa, ralliautolla kyläkaupan pihalla 58.
 - Avoinna: rekan kulutus on liian suuri (80 km/h tyhjänä noin 48 l/100 km). Uusi laskenta on tekeillä pilvessä.
