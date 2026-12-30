@@ -11,6 +11,14 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 30.12. klo 22.45
+- Pelissä klo 22.40 alkaen: peilit ruudulle peruuttaessa, näkökulman säätö (+, –, rulla ja Esc-valikko), moottorin kuumeneminen ja hajoaminen, nurmella sama kiihtyvyys kuin tiellä, siistimpi ruutu ja kulutus rekan kojelaudassa. Mitattu 60 kuvaa sekunnissa, ralliautolla kyläkaupan pihalla 58.
+- Avoinna: rekan kulutus on liian suuri (80 km/h tyhjänä noin 48 l/100 km). Uusi laskenta on tekeillä pilvessä.
+- Macilla kokeissa: vedessä ajon esto (vesi jarruttaa, moottori sammuu, T hinaa tielle).
+- Omistajan uudet toiveet: grafiikka kohti GTA V:n tasoa niin, että peliä voi pelata koko ajan (kevyempi versio vain, jos taso ei onnistu), ja kunnollinen uusi aloitussivu vanhan tilalle.
+- Yötyö Macilla on sallittu. Uutta ei viedä klo 7.15 jälkeen, ja aamulla kokeillaan koko peli läpi. Pilvessä tehtyjen uusien pakettien hakuun Mac pyytää omistajan luvan omassa keskustelussaan.
+- Omistajan tallennettu kuvanlaatu on Viileä, joka on tiloista kevyin.
+
 ### Lisäys 30.12. klo 22.25
 - Omistajan toiveet klo 21.51–22.22: peilit ruudulle peruuttaessa, näkökulman säätö (napit + ja – sekä valikko), moottori hajoaa ilman jäähdytysnestettä, nurmella sama kiihtyvyys kuin tiellä, rekan kulutus aidoksi ja kojelautaan, ruudun tekstit pienemmiksi ja turhat pois, tehtäviä, taloja, tankkaus ja lietteen tyhjennys koko kartalle, naapurin nurmikko päältäajettavalla, vedessä ei saa voida ajaa, aidompi vesi, tie vuoden 2026 rallipelien tasolle, polttoaine 1 €/l ja palkat sen mukaan.
 - Macilla pelikokeissa klo 22.19 alkaen: peilit, näkökulma, kuumeneminen, nurmi. Koodin vastatarkastus on valmis (työkansio 2, tarkistus/). Vedessä ajon esto samaan vientiin, jos ehtii.
