@@ -11,6 +11,14 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 30.12. klo 17.10
+- Pelissä klo 15.19 alkaen: tienvarren esineet. Klo 15.59 alkaen: rekan tehtävät, joista 5 on tarjolla (puhelin X, Rekan työt). Klo 16.51 alkaen: rekan työäänet (noin 43). Kukaan ei ole vielä kuunnellut ääniä pelissä.
+- Macilla kokeissa järjestyksessä: puusaunan uusi malli, rekan töiden esineet, uusi rekka. Loput 12 työtä tulevat peliin kokeiden jälkeen.
+- V8:n moottoriääni on testiversiossa. Avoinna: omistajan mielipide ja yksittäiset hitaat kuvat (vuorottelukokeessa 59,0 ja vanhalla 58,8 kuvaa sekunnissa).
+- Valmiina ja tarkistettuna Macille, Unrealissa kokeilematta: askeleet ja kehon äänet (130), kevyt metsä, mökin jääkaappi ja autossa näkyvät ostoskassit. Mac pyytää omistajan luvan askelille, jääkaapille ja kasseille.
+- Ensimmäinen työkansio on täynnä (256 Mt). Uudet paketit ovat kansiossa "Pohjolan reitit: työkansio 2".
+- Pilvessä kesken: rekan avautuvat ovet ja luukut.
+
 ### Lisäys 30.12. klo 15.15
 - Pelissä klo 13.17–13.32 alkaen: Audin moottoriääni 2, vaihteet nuolinäppäimillä (7 = automaatti, ajo W:llä ja S:llä) ja lyhyen nykäyksen korjaus.
 - Pelissä klo 13.45 alkaen: puulla lämpenevä sauna, klapit ja ostoskassi. Saunan sisätila puuttuu vielä.
