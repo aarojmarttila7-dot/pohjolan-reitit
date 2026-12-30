@@ -13,6 +13,7 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 
 ### Lisäys 30.12. klo 23.43
 - Pelissä klo 23.35 alkaen: vuorokausi (omistajan toive klo 23.02). Päivä klo 6–22 kestää 30 oikeaa minuuttia ja yö kymmenen. Aurinko laskee 21.30 ja nousee 4.30, yöllä valaisee kuu. Uuden valopaketin pitää lukea auringon korkeus pelin kellosta, eikä se saa toimia alle -3 asteessa.
+- Pelissä klo 23.47 alkaen: rekan avautuvat ovet, takaluukku, työkalu- ja letkukaappi (E). Kytkin rekka_auki.PAALLA.
 - Omistaja vahvisti linja-auton Macin keskustelussa klo 22.56: sen saa viedä peliin, kun se on kokeiltu.
 - Rekan kulutus, litran hinta 1 € ja palkat on lähetetty Macille (työkansio 2). Peliin vasta kokeen jälkeen. Kulutus noin 32 l/100 km tyhjänä ja 46 täytenä, palkat noin kolmasosaan tai puoleen. Avoin kysymys omistajalle: riittääkö aito kulutus vai pitääkö tankkaamisen tuntua enemmän (talous.json, kerroin).
 
