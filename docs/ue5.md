@@ -11,6 +11,12 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 30.12. klo 21.50
+- Omistajan palaute rekasta klo 21.35: ratti väärässä kohdassa, ratin pitää kääntyä 900 astetta, ja manuaalin pitää olla päällä. Kaikki kolme ovat pelissä klo 21.47 alkaen.
+- Ratti 285,3 -62 209,2 (Pitch -50), silmä 243 -62 262, katse -17. Ratti ±450 astetta. Manuaali on oletus rekassa ja ralliautossa, 7 vaihtaa automaatin, ja valinta tallentuu. Rekassa nuoli alas laittaa ykköseltä pakin.
+- Rekka seisoo kyläkaupan takana keräyspaikalla. Isossa kartassa (M) sitä ei näy, ja merkintä odottaa omistajan vastausta.
+- Seuraavaksi rekan avautuvat osat. Kokeet vasta, kun omistaja ei pelaa.
+
 ### Lisäys 30.12. klo 19.10
 - Pelissä tänään klo 17.09 alkaen: uusi puusauna, johon kävellään sisään. 17.36 rekan töiden esineet, 18.25 rekan V8-ääni (omistaja hyväksyi), 18.43 uusi rekka, 18.55 askelten äänet, 19.06 jääkaappi, ruokahylly ja autossa näkyvät ostoskassit.
 - Jonossa Macilla: rekan avautuvat ovet ja luukut (työkansio 2), kevyt metsä (viedään vain, jos 60 kuvaa sekunnissa pysyy), rekan loput 12 työtä, risteysten kummut.
