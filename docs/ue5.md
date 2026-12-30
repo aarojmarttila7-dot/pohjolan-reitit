@@ -2,9 +2,18 @@
 
 Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesivulta (24.12. klo 22.06). Pelin tiedostoja ei ole nähty tästä istunnosta, koska ne ovat vain omistajan Macilla. Ajantasainen totuus on siellä: `JATKO.md`, `PROJECT_NOTES.md`, `TEHTAVAT.md`.
 
-## Tila 30.12. klo 10.05 (uusin, ohittaa alla olevat vanhemmat kohdat)
+## Tila 30.12. klo 10.50 (uusin, ohittaa alla olevat vanhemmat kohdat)
 
-- Pelissä klo 9.57 alkaen: uusi ulkoasu, ajo kodista mökille samalla kartalla, korjattu peruutus ja vain kesä. Talvi on tallessa mutta piilotettu valikosta (omistajan toive), joten kelkka on pihassa.
+- Pelissä klo 10.20 alkaen: rengastie järven ympäri, silta, kolme metsäpolkua ja uusi kartta. Rovaniemi on piilossa mutta tallessa. Koko kierrosta ei ole ajettu yhteen menoon.
+- Pelissä klo 10.42 alkaen: toimiva pakki, peli jatkuu siitä mihin jäi, ja reitti näkyy vain pikkukartassa. Klo 9.57:n peruutuskorjaus ei toiminut omistajalla.
+- Macilla kesken testiversiossa: kahdeksan risteyksen kummut, vanhan ajan kyläkauppa ja 80 ääntä.
+- Pilvessä kesken: ralliauton kokoaminen sekä sen moottorin, turbon ja paukkeen äänet, jotka tehdään tietokoneella.
+- Valmiina omistajan yksityisessä työkansiossa, ei vielä pelissä: puusaunan, ostospussin ja ralliauton kulumisen toiminnot (85 testiä läpi, ei kokeiltu Unrealissa).
+- Omistaja vaihtoi isompaan Claude-pakettiin 30.12. Viikkorajan 85 %:n sääntö on yhä voimassa.
+
+## Tila 30.12. klo 10.05
+
+- Pelissä klo 9.57 alkaen: uusi ulkoasu, ajo kodista mökille samalla kartalla, peruutuksen ensimmäinen korjaus (ei riittänyt) ja vain kesä. Talvi on tallessa mutta piilotettu valikosta (omistajan toive), joten kelkka on pihassa.
 - Macilla kesken: rengastie järven ympäri, 300 metrin silta ja metsäpolut omana karttana.
 - Pilvessä valmiina, ei vielä pelissä: vanhan ajan kyläkauppa (ulkokuori, sisus, tuotteet, klapit ja paperikassit) ja 80 ääntä. Ne ovat omistajan yksityisessä työkansiossa.
 - Pilvessä kesken: yksi ajettava ralliauto (Audi quattro A2, kuluu ja pitää korjata) sekä puusaunan, ostospussin ja auton korjauksen toiminnot.
