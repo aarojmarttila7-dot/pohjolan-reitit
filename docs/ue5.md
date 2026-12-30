@@ -2,7 +2,16 @@
 
 Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesivulta (24.12. klo 22.06). Pelin tiedostoja ei ole nähty tästä istunnosta, koska ne ovat vain omistajan Macilla. Ajantasainen totuus on siellä: `JATKO.md`, `PROJECT_NOTES.md`, `TEHTAVAT.md`.
 
-## Tila 28.12. klo 19.20 (uusin, ohittaa alla olevat vanhemmat kohdat)
+## Tila 30.12. klo 9.10 (uusin, ohittaa alla olevat vanhemmat kohdat)
+
+- Omistaja avasi pelin teon uudelleen 30.12. klo 8.48. Mac tekee, pilvi auttaa. Grafiikka on tärkein: omistaja haluaa pelin ilmeen lähettämänsä kaivospelivideon tyyliin. 60 kuvaa sekunnissa pitää säilyä.
+- Pelissä 28.–29.12. alkaen: kesämökki, polttomoottorit ja korjaus, rekka, puhelin, kyläkaupan kassa, uinti ja vene. Keikat, sakot ja sähköautot on poistettu.
+- Macilla kesken testiversiossa: uusi ulkoasu (maa, puut, vuoret, talot, valo, ruudut), mökki samalle kartalle kodin kanssa ja kyläkaupan oikeat ikkunat.
+- Pilven osa: kyläkaupan tuotteet (1 367 kpl, omat etiketit) ovat valmiina omistajan yksityisessä työkansiossa. Niitä ei ole vielä tuotu peliin eikä nopeutta mitattu.
+- Uusi keskusta samalle kartalle on suunniteltu, ei aloitettu. Omistaja haluaa yhden kartan.
+- Ei tehdä: Revontulikettu, MetaHuman, Rovaniemen laajennus.
+
+## Tila 28.12. klo 19.20
 - Pelissä: aloitusruutu ja Esc-valikko, kesä ja talvi, uusi koti, kelkka, uusi auto sisustoineen, driftaus ja aito ajotuntuma, latausruutu.
 - Uusi keskusta oikean kartan mukaan (Esc, Uusi keskusta): navi, keikat, liikenne, valot, latausasemat, uudet tiet ja lumi. Vanha kaupunki on tallessa. Omistaja päättää, korvaako uusi sen.
 - Grafiikkapäivitys 1.0, noin 30 %: uusi taivas, valo, värit ja valikon Kuvanlaatu (Sujuva 60, Kaunis 30 kuvaa sekunnissa). Puuttuu järven heijastus, metsät, märkä tie ja auton pinnat.
