@@ -11,6 +11,11 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 30.12. klo 19.10
+- Pelissä tänään klo 17.09 alkaen: uusi puusauna, johon kävellään sisään. 17.36 rekan töiden esineet, 18.25 rekan V8-ääni (omistaja hyväksyi), 18.43 uusi rekka, 18.55 askelten äänet, 19.06 jääkaappi, ruokahylly ja autossa näkyvät ostoskassit.
+- Jonossa Macilla: rekan avautuvat ovet ja luukut (työkansio 2), kevyt metsä (viedään vain, jos 60 kuvaa sekunnissa pysyy), rekan loput 12 työtä, risteysten kummut.
+- Avoinna: kyläkaupan luona noin 50 kuvaa sekunnissa, sekä uudella että vanhalla rekalla. Kukaan ei ole vielä kuunnellut ääniä pelissä.
+
 ### Lisäys 30.12. klo 17.10
 - Pelissä klo 15.19 alkaen: tienvarren esineet. Klo 15.59 alkaen: rekan tehtävät, joista 5 on tarjolla (puhelin X, Rekan työt). Klo 16.51 alkaen: rekan työäänet (noin 43). Kukaan ei ole vielä kuunnellut ääniä pelissä.
 - Macilla kokeissa järjestyksessä: puusaunan uusi malli, rekan töiden esineet, uusi rekka. Loput 12 työtä tulevat peliin kokeiden jälkeen.
