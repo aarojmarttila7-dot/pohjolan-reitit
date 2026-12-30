@@ -11,6 +11,13 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 30.12. klo 13.05
+- Pelissä klo 12.33 alkaen: rallituntuma (0–100 noin 3 s, perä lähtee kaasulla, paremmin kääntyvä kovassa vauhdissa).
+- Pelissä sen jälkeen: oikeista äänitteistä tehdyt äänet ja siistimpi maisema, sekä klo 13.02 renkaiden savu, sorapöly ja pieniä korjauksia (uinti ja kauppa jatkuvat samasta paikasta).
+- Valmiina työkansiossa, ei vielä pelissä: viimeistelty Audi varaosineen, konetila osina korjaamista varten, moottoriääni 2, puusaunan sisus ja ulkokuori, 58 tienvarren esinettä, uusi metsä. Mitään näistä ei ole avattu Unrealissa.
+- Metsä viedään peliin vain, jos 60 kuvaa sekunnissa pysyy.
+- Pilvessä kesken: uusi rekka (osat viimeistelyssä, kokoaminen seuraavaksi) ja rekan tehtävät (logiikka tehty, tarkistus kesken).
+
 ### Lisäys 30.12. klo 12.20
 - Audin moottoriääni: omistaja valitsi version 2 (tehty oikeista äänitteistä). Paketti on työkansiossa, Macin istunto vie sen peliin. Muut versiot ovat tallessa.
 - Uusi rekka on nokaton V8 vuosimallia 2010, loka-autona. Malli on teossa. Macin antamat mitat ja vaatimukset ovat tekijöillä.
