@@ -2,7 +2,16 @@
 
 Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesivulta (24.12. klo 22.06). Pelin tiedostoja ei ole nähty tästä istunnosta, koska ne ovat vain omistajan Macilla. Ajantasainen totuus on siellä: `JATKO.md`, `PROJECT_NOTES.md`, `TEHTAVAT.md`.
 
-## Tila 30.12. klo 9.10 (uusin, ohittaa alla olevat vanhemmat kohdat)
+## Tila 30.12. klo 10.05 (uusin, ohittaa alla olevat vanhemmat kohdat)
+
+- Pelissä klo 9.57 alkaen: uusi ulkoasu, ajo kodista mökille samalla kartalla, korjattu peruutus ja vain kesä. Talvi on tallessa mutta piilotettu valikosta (omistajan toive), joten kelkka on pihassa.
+- Macilla kesken: rengastie järven ympäri, 300 metrin silta ja metsäpolut omana karttana.
+- Pilvessä valmiina, ei vielä pelissä: vanhan ajan kyläkauppa (ulkokuori, sisus, tuotteet, klapit ja paperikassit) ja 80 ääntä. Ne ovat omistajan yksityisessä työkansiossa.
+- Pilvessä kesken: yksi ajettava ralliauto (Audi quattro A2, kuluu ja pitää korjata) sekä puusaunan, ostospussin ja auton korjauksen toiminnot.
+- Auton käynnistyksen, ovien, pussin ja työkalujen äänet lataa omistaja itse, koska äänisivusto kieltää tekoälyn haut.
+- Omistajan uudet toiveet 30.12.: vanha kyläkauppa, yksi ralliauto, oikeat äänet, puilla lämmitettävä sauna (4–5 klapia syliin), ostokset pussiin.
+
+## Tila 30.12. klo 9.10
 
 - Omistaja avasi pelin teon uudelleen 30.12. klo 8.48. Mac tekee, pilvi auttaa. Grafiikka on tärkein: omistaja haluaa pelin ilmeen lähettämänsä kaivospelivideon tyyliin. 60 kuvaa sekunnissa pitää säilyä.
 - Pelissä 28.–29.12. alkaen: kesämökki, polttomoottorit ja korjaus, rekka, puhelin, kyläkaupan kassa, uinti ja vene. Keikat, sakot ja sähköautot on poistettu.
