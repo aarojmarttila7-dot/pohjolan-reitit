@@ -2,7 +2,16 @@
 
 Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesivulta (24.12. klo 22.06). Pelin tiedostoja ei ole nähty tästä istunnosta, koska ne ovat vain omistajan Macilla. Ajantasainen totuus on siellä: `JATKO.md`, `PROJECT_NOTES.md`, `TEHTAVAT.md`.
 
-## Tila 30.12. klo 10.50 (uusin, ohittaa alla olevat vanhemmat kohdat)
+## Tila 30.12. klo 11.50 (uusin, ohittaa alla olevat vanhemmat kohdat)
+
+- Pelissä klo 11.43 alkaen: ralliauton ensimmäinen versio vanhan auton tilalla. Mitattu Macilla: 60 kuvaa sekunnissa, 0–100 km/h 4,7 s, huippu 214 km/h. Pakki, käsijarru, valot, peilit, tallennus ja autonvaihto on kokeiltu.
+- Ralliautosta puuttuu: viimeistelty malli (tulee samoilla osien ja pintojen nimillä), oma moottoriääni sekä kulumisen ja korjaamisen kokeilu.
+- Omistaja hylkäsi moottoriäänen ensimmäisen version ("liikaa koneelta kuulostaa"). Uudesta tehdään kolme näytettä, ja omistaja valitsee.
+- Valmiina työkansiossa, ei vielä pelissä: 95 tietokoneella tehtyä sijaisääntä (ovet, pussi, työkalut ja muut puuttuvat).
+- Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
+- Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
+
+## Tila 30.12. klo 10.50
 
 - Pelissä klo 10.20 alkaen: rengastie järven ympäri, silta, kolme metsäpolkua ja uusi kartta. Rovaniemi on piilossa mutta tallessa. Koko kierrosta ei ole ajettu yhteen menoon.
 - Pelissä klo 10.42 alkaen: toimiva pakki, peli jatkuu siitä mihin jäi, ja reitti näkyy vain pikkukartassa. Klo 9.57:n peruutuskorjaus ei toiminut omistajalla.
