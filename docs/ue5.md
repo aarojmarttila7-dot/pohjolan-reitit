@@ -11,6 +11,11 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 30.12. klo 22.25
+- Omistajan toiveet klo 21.51–22.22: peilit ruudulle peruuttaessa, näkökulman säätö (napit + ja – sekä valikko), moottori hajoaa ilman jäähdytysnestettä, nurmella sama kiihtyvyys kuin tiellä, rekan kulutus aidoksi ja kojelautaan, ruudun tekstit pienemmiksi ja turhat pois, tehtäviä, taloja, tankkaus ja lietteen tyhjennys koko kartalle, naapurin nurmikko päältäajettavalla, vedessä ei saa voida ajaa, aidompi vesi, tie vuoden 2026 rallipelien tasolle, polttoaine 1 €/l ja palkat sen mukaan.
+- Macilla pelikokeissa klo 22.19 alkaen: peilit, näkökulma, kuumeneminen, nurmi. Koodin vastatarkastus on valmis (työkansio 2, tarkistus/). Vedessä ajon esto samaan vientiin, jos ehtii.
+- Pilvessä tekeillä: pihat ja talot, kylmäasema ja lietteen vastaanotto, leikkuri ja nurmityö, tien pinnat ja reunat, järven vesi, töiden paikat koko kartalle, kulutus ja talous. Kartan tiedot ovat yksityisessä artifactissa "Pohjolan reitit: pelin tiedot".
+
 ### Lisäys 30.12. klo 21.50
 - Omistajan palaute rekasta klo 21.35: ratti väärässä kohdassa, ratin pitää kääntyä 900 astetta, ja manuaalin pitää olla päällä. Kaikki kolme ovat pelissä klo 21.47 alkaen.
 - Ratti 285,3 -62 209,2 (Pitch -50), silmä 243 -62 262, katse -17. Ratti ±450 astetta. Manuaali on oletus rekassa ja ralliautossa, 7 vaihtaa automaatin, ja valinta tallentuu. Rekassa nuoli alas laittaa ykköseltä pakin.
