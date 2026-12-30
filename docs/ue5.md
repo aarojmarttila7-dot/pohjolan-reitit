@@ -11,6 +11,11 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 31.12. klo 0.32: TAUOLLA omistajan pyynnöstä
+- Omistaja: "Laita nyt pauselle. Sanon ku jatkat". Mitään ei aloiteta eikä viedä peliin ennen kuin omistaja sanoo. Myös Mac sai taukopyynnön.
+- Pilven työt pysäytettiin kesken. Tehty mutta ei vielä tarkistettu loppuun: pihat ja talot, asemat, nurmikkotyö, tien pinta, järvivesi, valo, kasvit ja bussin ajo. Kesken: leikkurin malli, tien reuna, uusien työpaikkojen kytkentä, autojen ja talojen pinnat, aloitussivun kolme ehdotusta sekä bussin ulkokuori, sisätila, matkustajat, tehtävät ja äänet.
+- Keskeneräisten töiden koodit, mallit, äänet ja tekijöiden tulokset ovat yksityisessä artifactissa "Pohjolan reitit: työkansio 3".
+
 ### Lisäys 30.12. klo 23.43
 - Pelissä klo 23.35 alkaen: vuorokausi (omistajan toive klo 23.02). Päivä klo 6–22 kestää 30 oikeaa minuuttia ja yö kymmenen. Aurinko laskee 21.30 ja nousee 4.30, yöllä valaisee kuu. Uuden valopaketin pitää lukea auringon korkeus pelin kellosta, eikä se saa toimia alle -3 asteessa.
 - Pelissä klo 23.47 alkaen: rekan avautuvat ovet, takaluukku, työkalu- ja letkukaappi (E). Kytkin rekka_auki.PAALLA.
