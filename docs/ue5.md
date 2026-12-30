@@ -11,6 +11,13 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 30.12. klo 12.20
+- Audin moottoriääni: omistaja valitsi version 2 (tehty oikeista äänitteistä). Paketti on työkansiossa, Macin istunto vie sen peliin. Muut versiot ovat tallessa.
+- Uusi rekka on nokaton V8 vuosimallia 2010, loka-autona. Malli on teossa. Macin antamat mitat ja vaatimukset ovat tekijöillä.
+- Vaihteet nuolinäppäimillä (ylös = isompi, alas = pienempi) Audiin ja rekkaan: pelissä on jo käsivaihteet, joten Macin istunto lisää näppäimet.
+- Rekan tehtävät: vähintään 12 erilaista, logiikka ja testit teossa.
+- Tavoite: testattu versio pelissä tänään klo 21.
+
 ## Tila 30.12. klo 10.50
 
 - Pelissä klo 10.20 alkaen: rengastie järven ympäri, silta, kolme metsäpolkua ja uusi kartta. Rovaniemi on piilossa mutta tallessa. Koko kierrosta ei ole ajettu yhteen menoon.
