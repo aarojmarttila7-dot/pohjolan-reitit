@@ -11,6 +11,13 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 1.50: rekan kulutus ja hinnat pelissä
+- Pelissä 1.1. klo 1.46 (Macin tieto): aito kulutus, polttoaine 1 €/l, uudet palkat. Kylällä mitattu 59,9–60 kuvaa/s. Tallennuskoe oli vielä ajossa.
+- Mac korjasi palkkojen aukon: kaivon maksettu osuus muistetaan (`d['talous']['kaivot']`), joten kaivosta maksetaan enintään tarjouksen verran. Uudet työt tehdään pelin nykyisen `rekkatyot.py`:n päälle.
+- Tiedossa: kaivon imu toimii moottori sammuksissa, ja kelkan ja veneen tankkaus voi mennä velaksi.
+- Pilvestä työkansio 2:ssa: järvivesi (asennus testiversioon käynnissä), leikkurin malli ja äänet (odottaa nurmikkotyötä). Bussin äänet valmiit, odottavat bussia.
+- Kylän nykäykset: kaksi pitkää kuvaa 13 mittauksessa, toinen muistin siivouksesta, toinen ensimmäisestä peruutuksesta. Mac selvittää.
+
 ### Lisäys 1.1.2027 klo 1.37: työ jatkuu
 - Omistaja kirjoitti pilveen ja Maciin klo 1.32: "Tee peli valamiiksi". Tauko on ohi. Yön 30.12. lupa asennuksiin ja linja-auton lupa ovat voimassa, varmuuskopio ennen jokaista.
 - Mac korjaa kaivopalkan aukon, vie kulutuksen ja hinnat peliin ja selvittää kylän nykäykset. Pilven keskeytyneet tekijät jatkavat siitä, mihin jäivät.
