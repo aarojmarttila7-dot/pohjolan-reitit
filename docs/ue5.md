@@ -11,6 +11,12 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 1.37: työ jatkuu
+- Omistaja kirjoitti pilveen ja Maciin klo 1.32: "Tee peli valamiiksi". Tauko on ohi. Yön 30.12. lupa asennuksiin ja linja-auton lupa ovat voimassa, varmuuskopio ennen jokaista.
+- Mac korjaa kaivopalkan aukon, vie kulutuksen ja hinnat peliin ja selvittää kylän nykäykset. Pilven keskeytyneet tekijät jatkavat siitä, mihin jäivät.
+- Asennusjärjestys: valon arvot, vesi, tiepinta ja reuna, pihat ja asemat uusien töiden kanssa, leikkuri ja nurmikkotyö, aloitussivu, linja-auto.
+- Aloitussivuksi valittiin ehdotus A (mökkiranta, auto ja valikko). Karttakirja (C) on varalla.
+
 ### Lisäys 31.12. klo 0.32: TAUOLLA omistajan pyynnöstä
 - Omistaja: "Laita nyt pauselle. Sanon ku jatkat". Mitään ei aloiteta eikä viedä peliin ennen kuin omistaja sanoo. Myös Mac sai taukopyynnön.
 - Pelissä klo 0.19 alkaen: uusi kevyt metsä. Rekan ajossa 60,0 kuvaa Sujuva-tilassa, Kaunis mittaamatta. Avoinna: kylässä satunnaisia nykäyksiä (52–60 kuvaa) sekä vanhalla että uudella metsällä.
