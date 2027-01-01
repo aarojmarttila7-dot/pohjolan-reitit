@@ -11,6 +11,12 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 11.42: linja-auto pelissä, omistajan ajelutauko
+- Linja-auto on pelissä: seisoo huoltoasemalla, ja sillä voi ajaa (vaiheet A ja B). Matkustajat ja työt (vaihe C) puuttuvat. Macin raskaat työt ovat seis, kunnes omistaja on lopettanut ajelun.
+- Mitattu (Viileä): ohjaamosta 60,0 kuvaa/s sillalla, rantatiellä ja kylässä, ulkoa 59,8-60,0. 0-60 km/h 9,4 s, jarrutus 60:stä 33 m, peruutus 8 km/h. Rekka 59,3, ralliauto 59,9.
+- Macin korjaukset pakettiin: valon yksikkö asetetaan kutsulla set_intensity_units, neljän peililasin kuvakohdat ja asento laskettu uudelleen, peilikuva joka 4. ruutu, bussin ajo ei enää kuluta moottorikelkkaa.
+- Puutteet: ei huoltoa eikä vikoja, sade kuuluu sisällä kuin ulkona, avoimella ovella ei ole törmäystä, mittaritaulu on päivällä tumma ilman valoja, mökkitien jyrkin mutka on ahdas. Äänten voimakkuutta ei ole kuunneltu. Huoltoaseman lähellä leijuu kaksi valkoista pylvästä (oli jo ennen bussia).
+
 ### Lisäys 1.1.2027 klo 10.52: linja-auto jonon kärkeen
 - Omistaja pyysi linja-auton peliin mahdollisimman pian ja sen jälkeen tauon, jotta pääsee ajamaan sillä. Mac kokeilee vaiheet A (seisoo) ja B (ajo) nykyisestä pelistä tehdyssä testiversiossa ja vie ne peliin. Matkustajat ja työt (vaihe C) tulevat vasta pelihetken jälkeen.
 - Kun bussi on pelissä, Macin raskaat työt ovat seis, kunnes omistaja on lopettanut.
