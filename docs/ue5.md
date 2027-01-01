@@ -11,6 +11,12 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 6.22: uusi järvivesi pelissä
+- Pelissä klo 6.18: uusi järvivesi ja rantakasvit (pinnat M_GrVesi2 ja M_GrVesi2K). Lämpimällä koneella kylä 57,4-60,0, rantatie 59,9-60,0 ja vene 60,0 kuvaa/s. Hinta +0,07-0,19 ms, suurimman ruovikon kohdalla kasvien kanssa +0,49 ms.
+- Puutteet: sadepisaran renkaat vain Kauniissa, märkä hiekka hehkuu klo 21 liian keltaisena, Niemi-mallissa on avoin pystyreuna mökkitien vieressä (tehdään oma rantapala).
+- Aloitussivu viimeisissä korjauksissa, maan pinta (KG_1) asennuksessa testiversioon. Uuden soran nimi on M_GrMokkiMaa33.
+- Latauksen jälkeen tulee noin 30 ms:n pysähdyksiä noin 2,2, 4,8, 7,6 ja joskus 10,4 sekunnin kohdalla. Syy ei ole peileissä eikä Pythonin muistin siivouksessa. Noin 10 sekunnin jälkeen peli on tasan 60,0.
+
 ### Lisäys 1.1.2027 klo 5.36: uusi valo ja asfaltti pelissä
 - Pelissä klo 5.11: uusi päivänvalo ja sininen taivas. Kylä lämpimällä koneella 56,0-60,0 kuvaa/s, vanhalla valolla 54,5-60,0. Hinta enintään +0,1 ms.
 - Pelissä klo 5.25: uusi asfaltti ja sora (pinnat Tie4). Hinta +0,04 ms (Viileä) ja -0,18 ms (Sujuva). Pito ennallaan. Lammikon karheus pidetään vähintään 0,30:ssä, koska sitä sileämpään pintaan tulee mustia pisteitä.
