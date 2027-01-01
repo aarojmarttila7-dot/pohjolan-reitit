@@ -11,6 +11,14 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 2.06: nykäys poistettu, uusia paketteja Macilla
+- Pelissä 1.1. klo 2.04: puulista luetaan osissa latausruudun aikana, pisin kuva 130 ms -> 17 ms. Sääntö: puiden muutosten jälkeen kutsutaan `puut.uusi(s)`, ei `s.puut=None`.
+- Mitattu: kylä 58–60 kuvaa/s, rengastie ja soratie rekalla 60,0, Kaunis uudella metsällä tasan 30.
+- Kulutuksen tallennuskoe meni läpi klo 1.50.
+- Työkansio 2:ssa odottavat: valon arvot ja pilvet, tiepinta (nykyisille tiemalleille), pinnat (ikkunat, varjot, lika), nurmikkotyö. Vesi, valo ja tiepinta ovat Macin testiversioissa. Uudet tiemallit (ojat, liittymät) kokeillaan myöhemmin yhdellä pätkällä.
+- UCX-törmäyslaatikot eivät tule Macin glTF-tuonnissa: paketteihin laatikot numeroina.
+- Bussityöt valmiit laskennallisesti. Ulkokuori, sisätila ja matkustajat kesken, sitten kokoaminen.
+
 ### Lisäys 1.1.2027 klo 1.50: rekan kulutus ja hinnat pelissä
 - Pelissä 1.1. klo 1.46 (Macin tieto): aito kulutus, polttoaine 1 €/l, uudet palkat. Kylällä mitattu 59,9–60 kuvaa/s. Tallennuskoe oli vielä ajossa.
 - Mac korjasi palkkojen aukon: kaivon maksettu osuus muistetaan (`d['talous']['kaivot']`), joten kaivosta maksetaan enintään tarjouksen verran. Uudet työt tehdään pelin nykyisen `rekkatyot.py`:n päälle.
