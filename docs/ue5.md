@@ -11,6 +11,13 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 7.30: aamun versio pelattavissa
+- Pelissä aamulla: valo 5.11, asfaltti ja sora 5.25, järvivesi 6.18, aloitussivu 6.46 ja rantahiekan korjaus 6.55.
+- Pitkä ajo (Viileä, 1920x1200, rekalla rengastietä 12,4 min levänneellä koneella): 59,9-60,0 kuvaa/s koko ajan, p99 16,8-16,9 ms, ei lämpörajoitusta. Lyhyt koe: ralliauton kiihdytys, kauppa ja uinti 60,0. Tallennus ennallaan.
+- Alun pysähdykset: levänneellä koneella vain ensimmäisen 0,5 sekunnin aikana (29, 20 ja 64 ms). Ne liittyvät luultavasti koneen muuhun kuormaan. Ei tutkita enempää, ellei omistaja huomaa nykimistä.
+- Kokeilematta: pitkä ajo ralliautolla, oikea koko ruudun tila. Lämpimällä koneella ralliauto kävi kylällä 55:ssä.
+- Pelihetken jälkeen testiversioon: maan pinta (KG_1) ja Niemen rantapala, sitten heinät (KG_3). Pilvessä tekeillä kaukometsä (KG_2).
+
 ### Lisäys 1.1.2027 klo 6.46: uusi aloitussivu pelissä
 - Pelissä klo 6.46: uusi aloitussivu. Valikko 60 kuvaa/s ensimmäisestä sekunnista, Jatka-painalluksesta peliin 1,6-2,1 s (ennen noin 5 s). Koko kulku kokeiltu pelin omista tiedostoista. `UUSI_PELI` on yhä False.
 - Korjattu samalla: veneeseen lopetettu peli jatkuu veneestä, turvakopioista viimeinen ehjä säilyy, Asetuksissa on Takaisin-rivi.
