@@ -11,6 +11,12 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 5.36: uusi valo ja asfaltti pelissä
+- Pelissä klo 5.11: uusi päivänvalo ja sininen taivas. Kylä lämpimällä koneella 56,0-60,0 kuvaa/s, vanhalla valolla 54,5-60,0. Hinta enintään +0,1 ms.
+- Pelissä klo 5.25: uusi asfaltti ja sora (pinnat Tie4). Hinta +0,04 ms (Viileä) ja -0,18 ms (Sujuva). Pito ennallaan. Lammikon karheus pidetään vähintään 0,30:ssä, koska sitä sileämpään pintaan tulee mustia pisteitä.
+- Vesi ja aloitussivu ovat korjausvaiheessa.
+- Auki: ensimmäisessä peruutuksessa 7-15 kuvaa yli 20 ms (oli jo ennen näitä), illan pilvet hieman liloja, asfaltti auton varjossa liian tumma. Levänneen ja pitkän ajon luvut mitataan, kun vesi ja aloitussivu ovat pelissä.
+
 ### Lisäys 1.1.2027 klo 3.49: linja-auto ja uusi maan pinta odottavat Macilla
 - Työkansio 4:ssä uutta: maan pinta (KG_1), yötaivas ja pilvien toinen versio sekä koko linja-auto (mallit, kuvat, äänet, ajo, työt ja kytkentä). Bussin osat kootaan komennolla `bash Bussi/kokoa.sh`.
 - Bussi on jonon viimeinen. Se kokeillaan kolmessa vaiheessa: seisoo huoltoasemalla, ajo, matkustajat ja työt. Testit menevät läpi jäljitelmässä, mutta Unrealissa bussia ei ole kokeiltu.
