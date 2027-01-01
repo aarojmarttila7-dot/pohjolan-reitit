@@ -11,6 +11,12 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 10.52: linja-auto jonon kärkeen
+- Omistaja pyysi linja-auton peliin mahdollisimman pian ja sen jälkeen tauon, jotta pääsee ajamaan sillä. Mac kokeilee vaiheet A (seisoo) ja B (ajo) nykyisestä pelistä tehdyssä testiversiossa ja vie ne peliin. Matkustajat ja työt (vaihe C) tulevat vasta pelihetken jälkeen.
+- Kun bussi on pelissä, Macin raskaat työt ovat seis, kunnes omistaja on lopettanut.
+- Odottavat: maan pinta (KG_1, lähes valmis testiversiossa), Niemen rantapala, heinät, kaukometsä, nurmikkotyö, uudet työt ja pihat, asemat, pinnat, pilvet, yötaivas, tien reuna.
+- Ralliauto 10 minuuttia kylän kautta: nykyinen peli 59,5 ja KG_1:n kanssa 59,9 kuvaa/s.
+
 ### Lisäys 1.1.2027 klo 7.50: kaukometsä valmis
 - KG_2 kaukometsä on valmis ja viety Macille (työkansio 4). Se täyttää paljaat rinteet: kevyessä vaihtoehdossa arviolta 23 300 metsikköä, 1 materiaali, ei varjoja eikä läpinäkyvyyttä. Pelin omat puut eivät muutu.
 - Asennus vasta KG_1:n, Niemen rantapalan ja KG_3:n jälkeen, ensin testiversioon. Raja 0,25 ms sillalla rekan ohjaamosta.
