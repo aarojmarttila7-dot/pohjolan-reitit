@@ -11,6 +11,14 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 3.49: linja-auto ja uusi maan pinta odottavat Macilla
+- Työkansio 4:ssä uutta: maan pinta (KG_1), yötaivas ja pilvien toinen versio sekä koko linja-auto (mallit, kuvat, äänet, ajo, työt ja kytkentä). Bussin osat kootaan komennolla `bash Bussi/kokoa.sh`.
+- Bussi on jonon viimeinen. Se kokeillaan kolmessa vaiheessa: seisoo huoltoasemalla, ajo, matkustajat ja työt. Testit menevät läpi jäljitelmässä, mutta Unrealissa bussia ei ole kokeiltu.
+- Maan pinta otetaan valon jälkeen ja mitataan ennen asennusta. `rengas.py` ja `keskusta.py` lukevat vanhoja maan pintojen nimiä, joten uudet nimet lisätään myös niihin.
+- Macin testiversioissa klo 3.25: vesi, päivänvalo, asfaltti ja aloitussivu.
+- Mitattu Macilla: kylä levänneellä koneella tasan 60,0 kuvaa/s, lämpimänä 55-60. Jokainen vienti mitataan levänneenä ja pitkän ajon jälkeen.
+- Pilvessä tekeillä: tienvarren heinät ja sitten kaukana näkyvä metsä.
+
 ### Lisäys 1.1.2027 klo 2.52: aloitussivu ja työt koko kartalle Macilla
 - Työkansio 2 on täynnä. Uudet paketit ovat yksityisessä artifactissa "Pohjolan reitit: työkansio 4".
 - Siellä odottavat: uusi aloitussivu (muuttaa vain `valikko.py`:tä), rekan työt koko kartalle ja uusi `paikat.json` (rakentamattomia paikkoja ei tarjota) sekä tien reunan koepätkä.
