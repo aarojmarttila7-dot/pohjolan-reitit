@@ -11,12 +11,18 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 7.50: kaukometsä valmis
+- KG_2 kaukometsä on valmis ja viety Macille (työkansio 4). Se täyttää paljaat rinteet: kevyessä vaihtoehdossa arviolta 23 300 metsikköä, 1 materiaali, ei varjoja eikä läpinäkyvyyttä. Pelin omat puut eivät muutu.
+- Asennus vasta KG_1:n, Niemen rantapalan ja KG_3:n jälkeen, ensin testiversioon. Raja 0,25 ms sillalla rekan ohjaamosta.
+- Ajettu vain Unrealin jäljitelmällä. Katsottava pelissä: hinta, välkkyminen ajossa, tarkkuuden vaihto 90 ja 250 metrissä, sävy yöllä ja latausaika.
+- Niemen rantapala (mökkitien vieressä oleva reuna) on myös Macilla odottamassa.
+
 ### Lisäys 1.1.2027 klo 7.22: aamun versio pelattavissa
 - Pelissä aamulla: valo 5.11, asfaltti ja sora 5.25, järvivesi 6.18, aloitussivu 6.46 ja rantahiekan korjaus 6.55.
 - Pitkä ajo (Viileä, 1920x1200, rekalla rengastietä 12,4 min levänneellä koneella): 59,9-60,0 kuvaa/s koko ajan, p99 16,8-16,9 ms, ei lämpörajoitusta. Lyhyt koe: ralliauton kiihdytys, kauppa ja uinti 60,0. Tallennus ennallaan.
 - Alun pysähdykset: levänneellä koneella vain ensimmäisen 0,5 sekunnin aikana (29, 20 ja 64 ms). Ne liittyvät luultavasti koneen muuhun kuormaan. Ei tutkita enempää, ellei omistaja huomaa nykimistä.
 - Kokeilematta: pitkä ajo ralliautolla, oikea koko ruudun tila. Lämpimällä koneella ralliauto kävi kylällä 55:ssä.
-- Pelihetken jälkeen testiversioon: maan pinta (KG_1) ja Niemen rantapala, sitten heinät (KG_3). Pilvessä tekeillä kaukometsä (KG_2).
+- Pelihetken jälkeen testiversioon: maan pinta (KG_1) ja Niemen rantapala, sitten heinät (KG_3) ja kaukometsä (KG_2).
 
 ### Lisäys 1.1.2027 klo 6.46: uusi aloitussivu pelissä
 - Pelissä klo 6.46: uusi aloitussivu. Valikko 60 kuvaa/s ensimmäisestä sekunnista, Jatka-painalluksesta peliin 1,6-2,1 s (ennen noin 5 s). Koko kulku kokeiltu pelin omista tiedostoista. `UUSI_PELI` on yhä False.
