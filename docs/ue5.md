@@ -17,7 +17,8 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Maan pinta otetaan valon jälkeen ja mitataan ennen asennusta. `rengas.py` ja `keskusta.py` lukevat vanhoja maan pintojen nimiä, joten uudet nimet lisätään myös niihin.
 - Macin testiversioissa klo 3.25: vesi, päivänvalo, asfaltti ja aloitussivu.
 - Mitattu Macilla: kylä levänneellä koneella tasan 60,0 kuvaa/s, lämpimänä 55-60. Jokainen vienti mitataan levänneenä ja pitkän ajon jälkeen.
-- Pilvessä tekeillä: tienvarren heinät ja sitten kaukana näkyvä metsä.
+- Tienvarren heinät (KG_3) valmistuivat klo 4.00 ja odottavat Macilla. Ne asennetaan maan pinnan ja aloitussivun jälkeen, oletuksena kevyt tiheys.
+- Kaukana näkyvä metsä aloitetaan pilvessä vasta viikkorajan nollauduttua 1.1. klo 7.
 
 ### Lisäys 1.1.2027 klo 2.52: aloitussivu ja työt koko kartalle Macilla
 - Työkansio 2 on täynnä. Uudet paketit ovat yksityisessä artifactissa "Pohjolan reitit: työkansio 4".
