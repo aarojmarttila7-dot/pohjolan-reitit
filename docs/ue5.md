@@ -11,6 +11,14 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 2.52: aloitussivu ja työt koko kartalle Macilla
+- Työkansio 2 on täynnä. Uudet paketit ovat yksityisessä artifactissa "Pohjolan reitit: työkansio 4".
+- Siellä odottavat: uusi aloitussivu (muuttaa vain `valikko.py`:tä), rekan työt koko kartalle ja uusi `paikat.json` (rakentamattomia paikkoja ei tarjota) sekä tien reunan koepätkä.
+- Työkansio 2:ssa odottavat myös asemat, kymmenen pihaa ja bussin matkustajat.
+- Järjestys Macille: valo ja kuivat soratiet, vesi, aloitussivu, asfaltti, nurmikkotyö A, työt ja pihat P1 ja P9, asemat, pinnat, pilvet, tien reuna, bussi.
+- Bussin sisätila on valmis pilvessä. Ulkokuori, ajokytkentä, yötaivas ja uusi maan pinta ovat tekeillä.
+- Mitään näistä ei ole kokeiltu Unrealissa ennen Macin koetta.
+
 ### Lisäys 1.1.2027 klo 2.06: nykäys poistettu, uusia paketteja Macilla
 - Pelissä 1.1. klo 2.04: puulista luetaan osissa latausruudun aikana, pisin kuva 130 ms -> 17 ms. Sääntö: puiden muutosten jälkeen kutsutaan `puut.uusi(s)`, ei `s.puut=None`.
 - Mitattu: kylä 58–60 kuvaa/s, rengastie ja soratie rekalla 60,0, Kaunis uudella metsällä tasan 30.
