@@ -11,7 +11,7 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
-### Lisäys 1.1.2027 klo 7.30: aamun versio pelattavissa
+### Lisäys 1.1.2027 klo 7.22: aamun versio pelattavissa
 - Pelissä aamulla: valo 5.11, asfaltti ja sora 5.25, järvivesi 6.18, aloitussivu 6.46 ja rantahiekan korjaus 6.55.
 - Pitkä ajo (Viileä, 1920x1200, rekalla rengastietä 12,4 min levänneellä koneella): 59,9-60,0 kuvaa/s koko ajan, p99 16,8-16,9 ms, ei lämpörajoitusta. Lyhyt koe: ralliauton kiihdytys, kauppa ja uinti 60,0. Tallennus ennallaan.
 - Alun pysähdykset: levänneellä koneella vain ensimmäisen 0,5 sekunnin aikana (29, 20 ja 64 ms). Ne liittyvät luultavasti koneen muuhun kuormaan. Ei tutkita enempää, ellei omistaja huomaa nykimistä.
