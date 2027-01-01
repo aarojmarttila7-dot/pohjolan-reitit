@@ -11,6 +11,12 @@ Koottu 25.12.2026 aiemman työistunnon yhteenvedosta ja lopusta sekä tilannesiv
 - Macilla kesken testiversiossa: risteysten kummut, vanhan ajan kyläkauppa, 80 ääntä, puusauna ja ostospussi.
 - Pilvessä kesken: ralliauton viimeistely ja äänet, puusaunan sisus, vanhan ajan tienvarsi, metsän puut ja aluskasvit.
 
+### Lisäys 1.1.2027 klo 6.46: uusi aloitussivu pelissä
+- Pelissä klo 6.46: uusi aloitussivu. Valikko 60 kuvaa/s ensimmäisestä sekunnista, Jatka-painalluksesta peliin 1,6-2,1 s (ennen noin 5 s). Koko kulku kokeiltu pelin omista tiedostoista. `UUSI_PELI` on yhä False.
+- Korjattu samalla: veneeseen lopetettu peli jatkuu veneestä, turvakopioista viimeinen ehjä säilyy, Asetuksissa on Takaisin-rivi.
+- Latauskuva peittää pysähdykset osittain: ensimmäisessä peruutuksessa pisin kuva on yhä 46 ms ja ajossa 36 ms. Seuraavaksi tutkitaan muistin käyttö.
+- Tekeillä Macilla: märän hiekan pinta, Niemi-mallin reunan mittaus, maan pinta (KG_1) testiversioon.
+
 ### Lisäys 1.1.2027 klo 6.22: uusi järvivesi pelissä
 - Pelissä klo 6.18: uusi järvivesi ja rantakasvit (pinnat M_GrVesi2 ja M_GrVesi2K). Lämpimällä koneella kylä 57,4-60,0, rantatie 59,9-60,0 ja vene 60,0 kuvaa/s. Hinta +0,07-0,19 ms, suurimman ruovikon kohdalla kasvien kanssa +0,49 ms.
 - Puutteet: sadepisaran renkaat vain Kauniissa, märkä hiekka hehkuu klo 21 liian keltaisena, Niemi-mallissa on avoin pystyreuna mökkitien vieressä (tehdään oma rantapala).
